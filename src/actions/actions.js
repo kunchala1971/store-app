@@ -1,0 +1,9 @@
+export const Increment = () => {
+  return { type: "INCREMENT" };
+};
+export const Decrement = () => {
+  return { type: "DCREMENT" };
+};
+export const Reset = () => {
+  return { type: "RESET" };
+};
